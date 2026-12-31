@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How SuperSuper handles your photos, pantry data, backups, and feedback.">
+  <title>SuperSuper Privacy Policy</title>
+  <style>
+    :root { color-scheme: light; background: #f7f8f3; color: #202820; }
+    body { margin: 0; font: 1rem/1.65 system-ui, sans-serif; }
+    main { max-width: 44rem; margin: auto; padding: 2rem clamp(1rem, 5vw, 2.5rem) 3rem; }
+    h1, h2 { color: #203d2f; line-height: 1.2; }
+    h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 0 0 .75rem; }
+    h2 { font-size: 1.35rem; margin: 2rem 0 .5rem; }
+    p { margin: .5rem 0 1rem; }
+    a { color: #18533e; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>SuperSuper Privacy Policy</h1>
+      <p>Effective <time datetime="2026-12-31">December 31, 2026</time></p>
+      <p>Luis Becerril is the developer of SuperSuper (SuperSuper: Pantry &amp; Shopping).
+        This policy describes how the Android app handles data, including in Google Play testing
+        builds. The app does not require an account or show ads. Cloud features depend on
+        whether the build has been configured to use them.</p>
+    </header>
+
+    <section>
+      <h2>Data on your device</h2>
+      <p>SuperSuper uses the camera to photograph groceries and, when you choose to join or restore
+        a pantry, to scan a QR code. The app stores grocery photos, recognized product details,
+        quantities, shopping lists and carts, pantry entries, trip and store history, settings,
+        and recent diagnostic logs on your device. The sections below explain when data leaves
+        the device.</p>
+    </section>
+
+    <section>
+      <h2>Product reading</h2>
+      <p>In builds with product reading enabled, the app sends grocery photos to Microsoft Azure
+        AI Foundry over HTTPS to read product details such as the name, package size, and price
+        shown on the label. It may also send product-type or search text to find similar groceries.
+        Avoid photographing people or sensitive information. The app asks the service not to
+        store its responses, but Microsoft may retain and review flagged samples under its
+        <a href="https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/abuse-monitoring">abuse monitoring policy</a>.</p>
+    </section>
+
+    <section>
+      <h2>Backup and shared pantry</h2>
+      <p>Testing builds configured with cloud backup turn it on by default. The app may upload
+        pantry entries and product details, shopping-trip history, store names, and grocery
+        thumbnails to Microsoft Azure Blob Storage to back up, restore, or sync your pantry.
+        The app encrypts pantry contents on your device before uploading over HTTPS. The storage
+        provider and developer do not receive the key needed to read the backup.</p>
+      <p>A shared pantry syncs with other devices you invite. People with the invite or recovery
+        code can access that pantry, so keep recovery codes private and only share invitations
+        with people you trust. In Settings, turn off <strong>Back up my pantry</strong> to stop
+        future backups on your device. If the pantry is shared, use <strong>Leave pantry</strong>
+        first. Other members keep access to their shared pantry.</p>
+    </section>
+
+    <section>
+      <h2>Optional tester feedback</h2>
+      <p>If your testing build offers online feedback, a report is sent to Luis Becerril only
+        when you choose to send it. The report goes over HTTPS to Microsoft Azure Table and Blob
+        Storage and is used to investigate problems and improve the app. It can include your
+        message, the current screen and product ID, app settings and recent diagnostic logs, the
+        time of the report, a random installation ID, app and build version, device model,
+        operating system, and language.</p>
+      <p><strong>Include screenshot and app data</strong> is off by default for each online report.
+        If you turn it on, the report can include what was visible on screen, your current cart
+        or trip, pantry entries, trip history and store data. The developer can read the feedback
+        and attachments you submit. Review the report before sending and leave out anything
+        you do not want to share.</p>
+    </section>
+
+    <section>
+      <h2>Retention and deletion</h2>
+      <p>To remove data stored by SuperSuper on this device, use Android's <strong>Clear storage</strong>
+        control for the app. This does not remove copies stored elsewhere. Turning backup off
+        also does not delete an existing cloud backup. Encrypted cloud records can remain
+        available for restore until deleted, and Azure recovery settings may retain deleted
+        copies temporarily. Leaving a shared pantry does not erase the shared copy or other
+        members' copies.</p>
+      <p>Submitted feedback is stored for troubleshooting; clearing the app does not delete
+        a report already sent. Contact the developer to request deletion of feedback or a
+        developer-hosted backup, or to ask about data retention. Provide enough context to
+        identify the report or backup, but do not email your recovery code.</p>
+    </section>
+
+    <section>
+      <h2>Privacy contact</h2>
+      <p>For privacy questions or data requests, email Luis Becerril at
+        <a href="mailto:luis@becerril.engineer">luis@becerril.engineer</a>.</p>
+    </section>
+  </main>
+</body>
+</html>
